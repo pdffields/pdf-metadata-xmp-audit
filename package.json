@@ -1,0 +1,21 @@
+{
+  "name": "pdf-metadata-xmp-audit",
+  "version": "1.0.0",
+  "description": "Zero-dependency CLI to inspect PDF /Info dictionary fields (/Title, /Author, /Subject, /Keywords, /Creator, /Producer, dates) and embedded XMP packet metadata for privacy leaks before sharing.",
+  "type": "module",
+  "bin": {
+    "pdf-metadata-xmp-audit": "./cli.mjs"
+  },
+  "scripts": {
+    "test": "node test.mjs"
+  },
+  "keywords": [
+    "pdf-metadata",
+    "xmp-metadata",
+    "pdf-info",
+    "pdf-privacy",
+    "metadata-remover"
+  ],
+  "homepage": "https://www.pdffields.com/pdf-metadata-editor",
+  "license": "MIT"
+}
